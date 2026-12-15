@@ -6,6 +6,7 @@ An installable, responsive launcher for Squab internal applications and branch r
 
 - Social Creator (Live)
 - Pricing / Unit Finder (Live)
+- Rental Performance (Live, private ChatGPT Site)
 - Insurance % Vs Moveins Report (Live, Google Sheets)
 - Insurance Audit (Live)
 - Operations (Dev)

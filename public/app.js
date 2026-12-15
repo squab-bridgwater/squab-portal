@@ -14,6 +14,13 @@ const apps = [
     icon: 'search'
   },
   {
+    name: 'Rental Performance',
+    description: 'Compare Rent Roll prices and discounts with web rates.',
+    url: 'https://squab-rental-performance.squab-storag-8905.chatgpt.site/',
+    status: 'Live',
+    icon: 'rental'
+  },
+  {
     name: 'Insurance Audit',
     description: 'Review and manage storage insurance audit checks.',
     url: 'https://squab-insurance-audit.web.app/',
@@ -94,6 +101,7 @@ const apps = [
 ];
 
 const icons = {
+  rental: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><rect x="7" y="9" width="3" height="8" rx="1"/><rect x="12.5" y="4" width="3" height="13" rx="1"/><rect x="18" y="11" width="3" height="6" rx="1"/></svg>',
   social: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.4"/><circle cx="8.5" cy="9" r="1.6"/><path d="m4.5 17 5-5 3.2 3 2.6-2.5L20 17.5"/></svg>',
   search: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3V10Z"/><path d="M9 20v-7h6v7"/></svg>',
   shield: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4.5 5.5v6.1c0 4.6 2.5 7.9 7.5 10.4 5-2.5 7.5-5.8 7.5-10.4V5.5L12 2Z"/><path d="m8.4 12.2 2.5 2.5 5-5"/></svg>',
