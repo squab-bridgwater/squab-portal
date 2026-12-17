@@ -1,10 +1,10 @@
-const CACHE_NAME = 'squab-portal-v17';
+const CACHE_NAME = 'squab-portal-v18';
 const CORE_ASSETS = [
   '/',
   '/index.html',
-  '/styles.css?v=15',
+  '/styles.css?v=16',
   '/assets/squab-bridgwater-background.webp',
-  '/app.js?v=17',
+  '/app.js?v=18',
   '/manifest.webmanifest?v=3',
   '/icons/portal-icon.svg',
   '/icons/portal-icon-192.png',

@@ -29,6 +29,7 @@ const apps = [
   },
   {
     name: 'Operations',
+    shortcut: { name: 'Squab Operations V2', label: 'Try V2', keywords: 'Dev V2', url: 'https://squab-operations-dev-v2.web.app/' },
     description: 'Open the Squab operations workspace and branch tools.',
     url: 'https://squab-operations-dev.web.app/',
     status: 'Dev',
@@ -176,6 +177,20 @@ function createCard(app, query = '') {
 
   if (!isGroup) {
     card.append(tile, content, arrow);
+    if (app.shortcut) {
+      // Keep the two links separate so the whole tile still opens the original app.
+      const wrapper = document.createElement('div');
+      wrapper.className = 'app-with-shortcut';
+      const shortcut = document.createElement('a');
+      shortcut.className = 'app-shortcut';
+      shortcut.href = app.shortcut.url;
+      shortcut.target = '_blank';
+      shortcut.rel = 'noopener noreferrer';
+      shortcut.textContent = app.shortcut.label;
+      shortcut.setAttribute('aria-label', app.shortcut.label + ' (' + app.shortcut.name + ' development app)');
+      wrapper.append(card, shortcut);
+      return wrapper;
+    }
     return card;
   }
 
@@ -213,7 +228,8 @@ function renderApps() {
   const query = appSearch.value.trim().toLocaleLowerCase('en-GB');
   const visible = apps.filter((app) => {
     const matchesStatus = activeFilter === 'all' || app.status.toLowerCase() === activeFilter;
-    const text = (app.name + ' ' + (app.description || '') + ' ' + app.status + ' ' + (app.links || []).map((link) => link.name).join(' ')).toLocaleLowerCase('en-GB');
+    const text = [app.name, app.description, app.status, app.shortcut?.name, app.shortcut?.label, app.shortcut?.keywords,
+      ...(app.links || []).map((link) => link.name)].filter(Boolean).join(' ').toLocaleLowerCase('en-GB');
     return matchesStatus && text.includes(query);
   });
 
