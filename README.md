@@ -16,6 +16,7 @@ An installable, responsive launcher for Squab internal applications and branch r
 - Branch Activity Sheets (Live, expandable group of six Google Sheets)
 - Digital Governance Overview (Live)
 - Site Audits (Dev)
+- Squab 3D Walkthroughs (Live, opens the branch chooser on the private ChatGPT Site)
 - Squab Connect (Live)
 
 ## Design and behaviour
@@ -33,6 +34,8 @@ An installable, responsive launcher for Squab internal applications and branch r
 ## Add or update an app
 
 Edit the `apps` array at the top of `public/app.js`.
+
+The all-branches walkthrough tile is registered by the deferred `public/walkthrough.js` after the launcher. It uses the same menu, search and filters. If changing its URL, also update the script version in `public/index.html` and `public/service-worker.js` and increment the cache name.
 
 For a normal tile, add `name`, `description`, `url`, `status` (`Live` or `Dev`) and `icon`.
 
